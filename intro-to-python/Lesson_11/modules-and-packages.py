@@ -71,3 +71,23 @@ print(mypow)
 
 pi = math.pi
 print(pi)
+
+
+import random
+
+number = random.randint(1, 10)
+print(number)
+print()
+
+code = random.randint(1000, 9999)
+print(f'Verification code: {code}')
+print()
+
+
+import datetime
+
+today = datetime.date.today()
+print(today)
+
+now = datetime.datetime.now()
+print(now)

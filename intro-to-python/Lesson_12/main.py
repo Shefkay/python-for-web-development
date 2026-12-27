@@ -59,54 +59,77 @@ for line in lines:
 # a+   append and read; preserves existing contents
 
 # r+ Read and Write
-with open('student.txt', 'r+') as file:
-  content = file.read()
-  print(content)
+# with open('student.txt', 'r+') as file:
+#   content = file.read()
+#   print(content)
 
 # you can also write to the file using r+.
 
 
 # w+ Write and Read
-with open('student.txt', 'w+') as file:
-  file.write('Name: David\n')
-  file.seek(0)
+# with open('student.txt', 'w+') as file:
+#   file.write('Name: David\n')
+#   file.seek(0)
 
-  content = file.read()
-  print(content)
+#   content = file.read()
+#   print(content)
 
 
 # a+ Append and Read
-with open('student.txt', 'a+') as file:
-  file.write('Name: Victor\n')
-  file.seek(0)
+# with open('student.txt', 'a+') as file:
+#   file.write('Name: Victor\n')
+#   file.seek(0)
 
-  content = file.read()
-  print(content)
+#   content = file.read()
+#   print(content)
 
 
 # File Pointers and seek()
 
-with open('student.txt', 'r') as file:
-  content = file.read(8)
+# with open('student.txt', 'r') as file:
+#   content = file.read(8)
 
-  print(content)
-  print(file.tell())
-
-
-with open('student.txt', 'r') as file:
-  file.seek(0)
-
-  content = file.read()
-  print(content)
+#   print(content)
+#   print(file.tell())
 
 
-with open('student.txt', 'r') as file:
-  first_read = file.read()
-  print('First reading')
-  print(first_read)
+# with open('student.txt', 'r') as file:
+#   file.seek(0)
 
-  file.seek(0)
+#   content = file.read()
+#   print(content)
 
-  second_read = file.read()
-  print('Second reading')
-  print(second_read)
+
+# with open('student.txt', 'r') as file:
+#   first_read = file.read()
+#   print('First reading')
+#   print(first_read)
+
+#   file.seek(0)
+
+#   second_read = file.read()
+#   print('Second reading')
+#   print(second_read)
+
+
+
+# Checking wether a File Exists
+import os
+# uses os.path.exists()
+if os.path.exists('student.txt'):
+  print('file exists!')
+else:
+  print('File does not exist!')
+
+
+
+if os.path.exists('student.txt'):
+  with open('student.txt', 'r') as file:
+    content = file.read()
+    print(content)
+else:
+  print('Student file not found')
+
+
+
+# Working with Directories and File Paths
